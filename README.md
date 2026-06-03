@@ -8,9 +8,13 @@ This project is used for parsing FCNT log files and generating output result dat
 
 * `run_parsing.sh`
   Shell script to automate setup and execution.
+  
+* `run_parsing.ps1`
+  Script for power shell users. (.\run_parsing.ps1)
 
-  * `fcnt_log_parses.py`
-    Main Python parsing script.
+
+* `fcnt_log_parses.py`
+  Main Python parsing script.
 
     ---
 
